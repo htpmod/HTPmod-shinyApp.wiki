@@ -53,7 +53,8 @@ Suppose the `site_dir` is under `/srv/shiny-server`. Type the following commands
 ```
 cd /srv/shiny-server
 sudo git clone https://github.com/htpmod/HTPmod-shinyApp.git
+sudo mv HTPmod-shinyApp/* . && sudo rm -rf HTPmod-shinyApp/
 ```
-
+Edit the `global.R` file under `growmod`, `htpdvis`, `HTPmod` and `predmod` and change the variable `APP_BASE` to the base URL of your Shiny apps, e.g., `http://localhost:3838/`
 
 
