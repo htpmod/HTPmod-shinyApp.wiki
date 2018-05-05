@@ -1,0 +1,1 @@
+© 2017. Author: Dijun Chen. All right reserved. This web application was built with the [Shiny framework](http://shiny.rstudio.com/). 
