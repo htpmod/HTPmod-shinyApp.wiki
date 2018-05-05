@@ -1,1 +1,1 @@
-Welcome to the HTPmod-shinyApp wiki!
+Welcome to the HTPmod ShinyApp wiki!
