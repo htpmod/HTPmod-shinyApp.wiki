@@ -54,7 +54,11 @@ Suppose the `site_dir` is under `/srv/shiny-server`. Type the following commands
 cd /srv/shiny-server
 sudo git clone https://github.com/htpmod/HTPmod-shinyApp.git
 sudo mv HTPmod-shinyApp/* . && sudo rm -rf HTPmod-shinyApp/
+sudo mkdir -p htpdvis/tmp predmod/tmp
+sudo chmod -R 777 htpdvis/tmp predmod/tmp
 ```
-Edit the `global.R` file under `growmod`, `htpdvis`, `HTPmod` and `predmod` and change the variable `APP_BASE` to the base URL of your Shiny apps, e.g., `http://localhost:3838/`
+Edit the `global.R` file under `growmod`, `htpdvis`, `HTPmod` and `predmod` and change the variable `APP_BASE` to the base URL of your Shiny apps, e.g., `http://localhost:3838/`. 
+
+Now, you can try the HTPmod ShinyApp with [http://localhost:3838/HTPmod](http://localhost:3838/HTPmod)
 
 
