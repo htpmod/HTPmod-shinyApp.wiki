@@ -1,6 +1,6 @@
 # HTPmod ShinyApp
 * [Introduction](Home)
-* [Install](Installation-Instructions)
+* [Install](Install)
 * [Tutorial](Tutorial)
   * [Input Data](Data) 
   * 
