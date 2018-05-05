@@ -1,1 +1,1 @@
-How to install
+Source code of HTPmod ShinyApp can be found at GitHub [https://github.com/htpmod/HTPmod-shinyApp](https://github.com/htpmod/HTPmod-shinyApp). See [this link](http://www.epiplant.hu-berlin.de/shiny/app/HTPmod/) for demo. 
