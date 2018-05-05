@@ -2,7 +2,7 @@
 * [Introduction](Home)
 * [Install](Install)
 * [Tutorial](Tutorial)
-  * [Input Data](input_data)  
+  * [Input Data](Data)  
 
 # General
 * [Citation](Cite)
