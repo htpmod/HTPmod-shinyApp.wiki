@@ -3,7 +3,6 @@
 * [Install](Install)
 * [Tutorial](Tutorial)
   * [Input Data](Data) 
-  * [Extension](Extension) 
   * 
 
 # General
