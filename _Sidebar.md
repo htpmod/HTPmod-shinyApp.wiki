@@ -1,9 +1,9 @@
-# HTPmod Shiny App
-* [Introduction and Quick Start](Home)
+# HTPmod ShinyApp
+* [Introduction](Home)
 * [Install](Install)
 * [Tutorial](Tutorial)
   * [Input Data](input_data)  
 
 # General
-* [Citation](cite)
-* [FAQ](faq)
+* [Citation](Cite)
+* [FAQ](FAQ)
