@@ -9,4 +9,6 @@ HTPmod is a Shiny application for modeling and visualization of biological data 
 * visualize large-scale complex data sets. 
 * ... and more!
 
-
+### Links 
+1. [Demo](http://www.epiplant.hu-berlin.de/shiny/app/HTPmod/)
+2. [Code](https://github.com/htpmod/HTPmod-shinyApp)
