@@ -1,2 +1,2 @@
 ## htpdVis for Data Visualization 
-<img src="https://github.com/htpmod/HTPmod-shinyApp/wiki/images/module3.png" width="100%" alt="htpdVis">
+<img src="https://github.com/htpmod/HTPmod-shinyApp/wiki/images/module3.png" alt="htpdVis">
