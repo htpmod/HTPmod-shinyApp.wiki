@@ -5,3 +5,5 @@ HTPmod accepts the simplest tables files (with rows as individuals and columns a
 ## Format of Input Data
 Input data can be separated by comma, semicolon, or tab. 
 
+## Examples
+In each of the three modules, we provide several example data sets for demonstration purpose. Users may refer to these example data sets to prepare their own data files. 
