@@ -19,4 +19,8 @@
 
     It will take for a while for the modeling process. Please wait ... 
 
+4. Currently available models. 
+
+    <img src="https://github.com/htpmod/HTPmod-shinyApp/wiki/images/predmod3.png" width="100%">
+
 
