@@ -1,6 +1,6 @@
 Welcome to the HTPmod ShinyApp Wiki!
 
-<img src="https://github.com/htpmod/HTPmod-shinyApp/wiki/images/home_page.png" width="100%" alt="Overview">
+<img src="https://github.com/htpmod/HTPmod-shinyApp/wiki/images/home_page.png" width="100%" alt="HTPmod">
 
 HTPmod is a Shiny application for modeling and visualization of biological data especially from high-throughput experiments, such as HTP (high-throughput plant phenotyping) and HTS (high-throughput sequencing). Using HTPmod, you can
 * model plant growth using time-course HTP data.
