@@ -7,17 +7,25 @@
 
     <img src="https://github.com/htpmod/HTPmod-shinyApp/wiki/images/htpdvis1.png" width="100%">
 
-3.  PCA
+3. Various plots. 
+    * PCA
     <img src="https://github.com/htpmod/HTPmod-shinyApp/wiki/images/htpdvis2.png" width="100%">
-    t-SNE
+
+    * t-SNE
     <img src="https://github.com/htpmod/HTPmod-shinyApp/wiki/images/htpdvis3.png" width="100%">
-    MDS
+
+    * MDS
     <img src="https://github.com/htpmod/HTPmod-shinyApp/wiki/images/htpdvis4.png" width="100%">
-    SOM
+
+    * SOM
     <img src="https://github.com/htpmod/HTPmod-shinyApp/wiki/images/htpdvis5.png" width="100%">
-    K-MC
+
+    * K-MC
     <img src="https://github.com/htpmod/HTPmod-shinyApp/wiki/images/htpdvis6.png" width="100%">
-    HCA
+
+    * HCA
     <img src="https://github.com/htpmod/HTPmod-shinyApp/wiki/images/htpdvis7.png" width="100%">
-    Misc
+
+    * Misc
     <img src="https://github.com/htpmod/HTPmod-shinyApp/wiki/images/htpdvis8.png" width="100%">
+
