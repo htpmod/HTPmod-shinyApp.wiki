@@ -1,9 +1,9 @@
 ## Growth Modeling 
-1. Go to the [main page](http://www.epiplant.hu-berlin.de/shiny/app/HTPmod/) of the app. 
+1. Go to the [main page](http://www.epiplant.hu-berlin.de/shiny/app/HTPmod/) of the app. Click to `Launch` bottom to enter the `growMod` module. 
 
    <img src="https://github.com/htpmod/HTPmod-shinyApp/wiki/images/module1.png" alt="Growth Modeling">
 
-2. Click to `Launch` bottom to enter the `growMod` module. 
+2. The navigation. 
 
    <img src="https://github.com/htpmod/HTPmod-shinyApp/wiki/images/module1-nav.png" alt="Navigation">
 
