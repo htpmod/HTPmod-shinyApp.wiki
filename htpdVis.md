@@ -7,6 +7,8 @@
 
     <img src="https://github.com/htpmod/HTPmod-shinyApp/wiki/images/htpdvis1.png" width="100%">
 
+    Select one example data for demonstration. 
+
 3. Various plots. 
     * PCA
     <img src="https://github.com/htpmod/HTPmod-shinyApp/wiki/images/htpdvis2.png" width="100%">
